@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="ecom.css">
+        <script src="ecom.js" defer></script>
+        <title>ramenzon.com</title>
+    </head>
+    <body>
+        <header>
+            <div class="logo">
+                <a href="#">
+                    <img id="logo-img" src="img/Ramen.jpg" alt="Logo">
+                </a>
+            </div>
+            <div class="heading">
+               <h2> Ramenzon  </h2>
+               <h5> - By Ishika Ahuja||02976802723</h5>
+            </div>
+            <div class="cart">
+                <a href="#cart-container">
+                <img id="cart-img" src="img/shopping-cart.avif" alt="Cart">
+                </a>
+            </div>
+        </header>
+
+        <div class="container">
+            <div class="item-container">
+                <div class="item-image-container">
+                    <img id="item-image" src="img/OIP.webp" alt="shinramen">
+                </div>
+                <div class="item-desc-container">
+                    <div class="item-name">
+                        Shin Ramen
+                    </div>
+                    <div class="item-price">
+                        $1.5
+                    </div>
+                </div>
+                <div class="add-container">
+                    <button class="addtocartbutton" onclick="additem('shinramen chicken','1.5')">Add To Cart</button>
+                </div>
+            </div>
+
+             <div class="item-container">
+                <div class="item-image-container">
+                    <img id="item-image" src="img/buldakcheese.jpg" alt="shinramen">
+                </div>
+                <div class="item-desc-container">
+                    <div class="item-name">
+                        Buldak Cheese
+                    </div>
+                    <div class="item-price">
+ $2
+                    </div>
+                </div>
+                <div class="add-container">
+                    <button class="addtocartbutton" onclick="additem('Buldak Cheese','2')">Add To Cart</button>
+                </div>
+            </div>
+
+             <div class="item-container" id="cart-container">
+                <div class="item-image-container">
+                    <img id="item-image" src="img/chicken.webp" alt="shinramen">
+                </div>
+                <div class="item-desc-container">
+                    <div class="item-name">
+                        Shin ramenyun Chicken
+                    </div>
+                    <div class="item-price">
+                        $1.7
+                    </div>
+                </div>
+                <div class="add-container">
+                    <button class="addtocartbutton" onclick="additem('Shin ramenyun Chicken','1.7')">Add To Cart</button>
+                </div>
+            </div>
+
+        </div>
+        <div class="cart-container">
+        </div>
+        <div class="shop">
+            <div class="total-cost">
+            </div>
+            <button type="submit" onclick="clearcart()">SHOP</button>
+        </div>
+
+    </body>
+</html>

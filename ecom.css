@@ -1,0 +1,163 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f3f3;
+}
+
+header {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;  
+    
+}
+.heading{
+    display: flex;
+    align-items: baseline;
+}
+.heading h5{
+    color: lightpink;
+
+}
+#logo-img {
+    height: 50px;     
+}
+
+#cart-img {
+    height: 45px;
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 30px;
+}
+
+/* CARD (BIGGER) */
+.item-container {
+    background-color: white;
+    width: 300px;        
+    padding: 18px;
+    border-radius: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.item-container:hover {
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    transform: translateY(-6px);
+}
+
+/* IMAGE */
+.item-image-container {
+    height: 230px;        
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#item-image {
+    max-width: 100%;
+    max-height: 100%;
+}
+
+/* TEXT */
+.item-name {
+    font-size: 18px;      
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.item-price {
+    font-size: 20px;
+    color: #B12704;
+    font-weight: bold;
+}
+
+/* BUTTON */
+.add-container {
+    margin-top: 12px;
+    text-align: center;
+}
+
+.addtocartbutton {
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    padding: 10px 18px;
+    border-radius: 25px;
+
+    font-family: "Trebuchet MS", sans-serif; 
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.addtocartbutton:hover {
+    background-color: #f7ca00;
+}
+
+.cart-container {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* EACH ITEM */
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.desc {
+    font-size: 16px;
+    color: #0f1111;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #B12704;
+}
+
+/* SHOP SECTION */
+.shop {
+    background-color: white;
+    margin: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* TOTAL COST */
+.total-cost {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BUTTON */
+.shop button {
+    background-color: #ffd814;
+    border: 1px solid #fcd200;
+    padding: 10px 50px;
+    border-radius: 25px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.shop button:hover {
+    background-color: #f7ca00;
+}
